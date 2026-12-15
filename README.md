@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Akash 👋
 
-<!--
-**AKASH8838NETIZEN/AKASH8838NETIZEN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.E./B.Tech student (2024–2028) at Coimbatore Institute of Technology
 
-Here are some ideas to get you started:
+I'm building my skills in programming and exploring how software connects with the real world.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm learning
+- 🐍 Python and data analysis
+- 💻 C++ and problem solving
+- 🤖 AI and Generative AI
+- 🔌 IoT and cybersecurity basics
+- 🎨 Design tools like Canva
+
+## Currently
+- Practising Python through small, consistent projects
+- Preparing for internships and hackathons
+- Learning in public — one commit at a time
+
+## Find my work
+- [Python Learning Journey](https://github.com/AKASH8838NETIZEN/python-learning-journey)
+
+> Consistency beats intensity. Small progress every week.
